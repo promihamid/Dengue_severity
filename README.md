@@ -49,7 +49,7 @@ Data were collected from a government medical institution in Dhaka, Bangladesh.
 
 | Attribute | Description |
 |---|---|
-| Age, Sex | Demographics |
+| Age, safe | Demographics |
 | Hb | Hemoglobin |
 | HCT | Hematocrit |
 | TC | Total leukocyte count |
@@ -207,6 +207,3 @@ ClinicalBERT has the lowest Brier score (0.195). All three models exceed the maj
 
 We thank the government medical institution in Dhaka, Bangladesh, for providing the clinical data, and the authors of [BioBERT](https://github.com/dmis-lab/biobert), [ClinicalBERT](https://github.com/EmilyAlsentzer/clinicalBERT), and [nlpaug](https://github.com/makcedward/nlpaug).
 
-## 📬 Contact
-
-For questions or dataset access requests, please open an issue or contact `<your-email@example.com>`.
